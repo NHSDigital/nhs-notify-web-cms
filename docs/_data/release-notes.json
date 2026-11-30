@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "name": "Core 4.80.0",
+      "jira_name": "core-4.80.0",
+      "release_date": "2026-11-25",
+      "items": [
+        {
+          "key": "CCM-26424",
+          "release_notes": "We've fixed several bugs and made some AWS changes to improve resilience and make the NHS Notify service more robust."
+        }
+      ]
+    },
+    {
       "name": "Template Management 1.0.2",
       "jira_name": "template-management-1.0.2",
       "release_date": "2026-11-16",
