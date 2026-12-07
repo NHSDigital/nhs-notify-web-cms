@@ -9,7 +9,7 @@ has_children: true
 permalink: /pricing-and-commercial/
 redirect_from: /pricing/
 ---
-Last updated: 26 August 2026
+Last updated: 7 December 2026
 
 It’s free to send NHS App messages and emails through NHS Notify.
 
@@ -34,7 +34,7 @@ It costs 2.4 pence (plus VAT) for every text message you send.
 
 ## Letters
 
-It costs 64 pence to send a letter with one double-sided sheet of paper using NHS Notify's standard postage.
+It costs 75 pence to send a letter with one double-sided sheet of paper using NHS Notify's standard postage.
 
 {% include components/action-link.html
     url='/pricing-and-commercial/letters'
