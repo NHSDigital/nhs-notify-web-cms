@@ -14,11 +14,11 @@ Eligible secondary care trusts can get up to £50,000 of free messaging after se
 * integrated with NHS Notify for direct-to-patient messaging
 * sent 25,000 qualifying messages
 
-Free messaging covers chargeable text messages and letters sent through NHS Notify. It lasts for up to 6 months from the day of go-live or until your trust has used £50,000 of free messaging, whichever comes first.
+Free messaging covers chargeable text messages and letters sent through NHS Notify. It lasts for up to 6 months from the day of go live or until your trust has used £50,000 of free messaging, whichever comes first.
 
 After this, standard charges apply again.
 {% include components/inset-text.html
-text='Free messaging is not a cash payment, and any unused amount cannot be carried forward.'
+text='Free messaging is not a cash payment and any unused amount cannot be carried forward.'
 %}
 
 ## Who can take part
