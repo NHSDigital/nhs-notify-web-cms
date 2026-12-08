@@ -1,0 +1,42 @@
+---
+layout: mini-hub
+title: Overview
+nav_title: Failure codes and descriptions
+nav_order: 9.5
+permalink: /using-nhs-notify/failure-codes
+section: Sending messages
+mini_hub_topic: Failure codes and descriptions
+mini_hub_pages:
+  - title: Overview
+    url: /using-nhs-notify/failure-codes
+    current: true
+  - title: Message failure codes and descriptions
+    url: /using-nhs-notify/failure-codes/message
+  - title: Channel failure codes and descriptions
+    url: /using-nhs-notify/failure-codes/channel
+
+previous_page:
+
+next_page:
+  title: Message failure codes and descriptions
+  url: /using-nhs-notify/failure-codes/message
+published: true
+---
+
+Use these pages to get more details about [message failure codes and descriptions](/using-nhs-notify/failure-codes/message) and [channel failure codes and descriptions](/using-nhs-notify/failure-codes/channel).
+
+A message can fail to reach the recipient because either:
+
+- the message could not be sent using any of the channels in your message plan (message failure), or
+- one or more of the channels in your message plan failed to deliver the message (channel failure).
+
+## If you are using NHS Notify API
+
+When you check the status of a message or channel that has failed, you will get a:
+
+- failure code
+- failure description
+
+## If you are using NHS Notify MESH
+
+When you check the status of a message or channel that has failed, you will get a failure description only.
