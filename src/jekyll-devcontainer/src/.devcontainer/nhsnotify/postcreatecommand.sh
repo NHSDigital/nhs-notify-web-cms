@@ -14,10 +14,13 @@ pre-commit install \
     --config scripts/config/pre-commit.yaml \
     --install-hooks
 
+asdf plugin add pnpm || :
+asdf install pnpm
+
 cd docs || exit 1
 bundle config set --local path vendor/bundle
 bundle install
-npm install
+pnpm install --frozen-lockfile
 make include-npm-deps
 
 echo 'post-create setup complete'

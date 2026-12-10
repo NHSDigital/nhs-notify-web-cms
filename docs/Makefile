@@ -8,28 +8,28 @@ h help:
 	@egrep '^\S|^$$' Makefile
 
 include-npm-deps:
-	@cp node_modules/nhsuk-frontend/dist/nhsuk.min.js assets/js/nhsuk.min.js
+	@cp node_modules/nhsuk-frontend/dist/nhsuk/nhsuk-frontend.min.js assets/js/nhsuk.min.js
 
 config: install
 
 install:
 	bundle config set --local path vendor/bundle
 	bundle install
-	npm install
+	pnpm install --frozen-lockfile
 	make include-npm-deps
 
 s serve:
 	bundle exec jekyll serve --trace --livereload
 
 define baseurlparam =
-$(if $(BASE_URL),-- --baseurl $(BASE_URL),-- --baseurl "")
+$(if $(BASE_URL),--baseurl $(BASE_URL),--baseurl "")
 endef
 
 build: version
-	npm run build $(baseurlparam)
+	pnpm run build $(baseurlparam)
 
 debug: version
-	npm run debug
+	pnpm run debug
 
 version:
 	touch _config.version.yml
