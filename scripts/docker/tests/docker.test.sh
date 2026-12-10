@@ -29,6 +29,7 @@ function main() {
     test-docker-build \
     test-docker-image-from-signature \
     test-docker-comment-only-versions \
+    test-docker-image-pin-precedence \
     test-docker-version-precedence \
     test-docker-version-file \
     test-docker-test \
@@ -94,6 +95,28 @@ function test-docker-comment-only-versions() {
   rm -f "$versions_file"
   grep -q "FROM python:latest" Dockerfile.effective
 }
+
+function test-docker-image-pin-precedence() (
+  local test_dir
+  test_dir=$(mktemp -d)
+  trap 'rm -f "$test_dir/versions" "$test_dir/Dockerfile.effective"; rmdir "$test_dir"' EXIT
+
+  local digest="sha256:0135ae6442d1269379860b361760ad2cf6ab7c403d21935a8015b48d5bf78a86"
+  printf 'python 3.13.2\n# docker/python 3.11.4-alpine@%s\n' "$digest" > "$test_dir/versions"
+  printf 'FROM python:latest\n' > "$test_dir/Dockerfile.effective"
+  TOOL_VERSIONS="$test_dir/versions" dir="$test_dir" _replace-image-latest-by-specific-version
+  grep -Fxq "FROM python@$digest" "$test_dir/Dockerfile.effective" || return 1
+
+  printf '# docker/python 3.11.4-alpine@%s\npython 3.13.2\n' "$digest" > "$test_dir/versions"
+  printf 'FROM python:latest\n' > "$test_dir/Dockerfile.effective"
+  TOOL_VERSIONS="$test_dir/versions" dir="$test_dir" _replace-image-latest-by-specific-version
+  grep -Fxq "FROM python@$digest" "$test_dir/Dockerfile.effective" || return 1
+
+  printf 'python 3.13.2\n' > "$test_dir/versions"
+  printf 'FROM python:latest\n' > "$test_dir/Dockerfile.effective"
+  TOOL_VERSIONS="$test_dir/versions" dir="$test_dir" _replace-image-latest-by-specific-version
+  grep -Fxq 'FROM python:3.13.2' "$test_dir/Dockerfile.effective"
+)
 
 function test-docker-version-precedence() (
   local test_dir

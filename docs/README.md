@@ -10,7 +10,7 @@ In the `docs` directory run the following command:
 make install
 ```
 
-This installs dependencies required by `Jekyll` and `pnpm` and copies the NHS frontend JavaScript bundle to `assets/js/nhsuk.min.js`.
+This installs dependencies required by `Jekyll` and `pnpm` and copies the NHS frontend JavaScript bundle to `assets/js/nhsuk-frontend.min.js`.
 
 ## Running the application
 

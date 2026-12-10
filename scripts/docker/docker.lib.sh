@@ -232,7 +232,7 @@ function _replace-image-latest-by-specific-version() {
 
   if [ -f "$versions_file" ]; then
     # First, list the entries specific for Docker to take precedence, then the rest but exclude comments
-    content=$(awk '/^#[[:space:]]*docker\// { print; next } /^[[:space:]]*#/ { next } NF { print }' "$versions_file")
+    content=$(awk '/^#[[:space:]]*docker\// { print; next } /^[[:space:]]*#/ { next } NF { other = other $0 ORS } END { printf "%s", other }' "$versions_file")
     echo "$content" | while IFS= read -r line; do
       [ -z "$line" ] && continue
       line=$(echo "$line" | sed "s/^#\s*//; s/\s*#.*$//" | sed "s;docker/;;")
