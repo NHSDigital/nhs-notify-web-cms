@@ -1,17 +1,9 @@
 #!/bin/bash
 
-rm -Rf ~/.asdf
-git clone https://github.com/asdf-vm/asdf.git ~/.asdf;
-chmod +x ~/.asdf/asdf.sh;
-echo '. $HOME/.asdf/asdf.sh' >> ~/.zshrc
-echo '. $HOME/.asdf/completions/asdf.bash' >> ~/.zshrc
+set -euo pipefail
 
-source ~/.zshrc
-
-echo 'asdf setup complete'
-
-make config
-
-jekyll --version && cd docs && bundle install && pnpm install --frozen-lockfile
-
-echo 'jekyll setup complete'
+MISE_TRUSTED_CONFIG_PATHS="$(git rev-parse --show-toplevel)"
+export MISE_TRUSTED_CONFIG_PATHS
+export MISE_OVERRIDE_TOOL_VERSIONS_FILENAMES=none
+mise --locked install
+mise exec --locked -- make config
