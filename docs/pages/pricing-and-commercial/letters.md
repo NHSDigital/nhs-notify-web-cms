@@ -9,10 +9,11 @@ nav_order: 3
 permalink: /pricing-and-commercial/letters
 redirect_from: /pricing/letters
 ---
+Last updated: 7 December 2026
 
 The cost of sending a standard letter depends on the postage you use and how many sheets of paper you need.
 
-NHS Notify’s standard postage is the default and most cost-effective option. It costs 64 pence to send a letter with one double-sided sheet of paper.
+NHS Notify’s standard postage is the default and most cost-effective option. It costs 75 pence to send a letter with one double-sided sheet of paper.
 
 Prices include:
 
@@ -27,11 +28,11 @@ If your letter uses different postage or has more than one sheet of paper, the c
 
 | Paper    | Standard postage | Business class | First class |
 | -------- | ---------------- | -------------- | ----------- |
-| 1 sheet  | 64 pence         | 73 pence       | £1.63       |
-| 2 sheets | 67 pence         | 76 pence       | £1.66       |
-| 3 sheets | 70 pence         | 79 pence       | £1.69       |
-| 4 sheets | 73 pence         | 82 pence       | £1.72       |
-| 5 sheets | 76 pence         | 85 pence       | £1.75       |
+| 1 sheet  | 75 pence         | 84 pence       | £1.75       |
+| 2 sheets | 78 pence         | 87 pence       | £1.78       |
+| 3 sheets | 81 pence         | 90 pence       | £1.81       |
+| 4 sheets | 84 pence         | 93 pence       | £1.84       |
+| 5 sheets | 87 pence         | 96 pence       | £1.87       |
 
 To use business class or first class postage:
 
@@ -46,12 +47,12 @@ Accessible formats include the standard letter and the accessible format. Prices
 
 Braille letters cost:
 
-- £3.28 for a letter with one sheet
+- £3.29 for a letter with one sheet
 - £1.64 for each extra sheet
 
 Audio CD letters cost:
 
-- £6.45 for a letter with one sheet
+- £6.46 for a letter with one sheet
 - £3.23 for each extra sheet
 
 Find out more about [accessible formats]({% link pages/using-nhs-notify/accessible-formats.md %}).
