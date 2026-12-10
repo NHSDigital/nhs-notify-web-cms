@@ -26,6 +26,8 @@ jobs:
     permissions:
       contents: read
     runs-on: ubuntu-latest
+    env:
+      BUNDLE_DEPLOYMENT: "true"
     defaults:
       run:
         working-directory: docs
@@ -47,7 +49,6 @@ jobs:
       - name: Install Ruby dependencies
         env:
           MISE_OVERRIDE_TOOL_VERSIONS_FILENAMES: none
-          BUNDLE_DEPLOYMENT: "true"
         run: mise exec --locked -- bundle install
       - name: Setup Pages
         id: pages
