@@ -139,6 +139,11 @@ Text message sender names must not:
 - be in the list of sender names you cannot use
 <!-- vale off -->
 
+{% include components/inset-text.html
+  text="If you want to use 'no reply' in your sender name, you must use 'NHSNoReply'. Do not use any variations of this."
+  classes='nhsuk-u-margin-top-2'
+%}
+
 {% include components/details.html
 heading='List of sender names and terms that you cannot use'
 text='
@@ -176,7 +181,6 @@ Do not use any of the following sender names, terms or any variations in your te
 - mobile
 - MSG
 - network
-- NHSNoReply
 - NHSNotify
 - NoReply
 - notify
