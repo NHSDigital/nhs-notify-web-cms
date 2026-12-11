@@ -42,8 +42,6 @@ make config
 prek run --config scripts/config/pre-commit.yaml --all-files
 ```
 
-On Intel Macs, mise builds Ruby from source; install the [Ruby build prerequisites](https://github.com/rbenv/ruby-build/wiki#suggested-build-environment).
-
 See [developer setup](docs/README.md) for Jekyll and site-specific instructions.
 
 #### Setup guides
