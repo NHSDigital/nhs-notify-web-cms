@@ -7,7 +7,7 @@ source "https://rubygems.org"
 #
 # This will help ensure the proper Jekyll version is running.
 # Happy Jekylling!
-gem "jekyll", "~> 4.3.3"
+gem "jekyll", "~> 4.4.1"
 gem "csv"
 gem "base64"
 gem "bigdecimal"
@@ -24,7 +24,7 @@ gem "webrick"
 # If you have any plugins, put them here!
 group :jekyll_plugins do
   gem 'jekyll-content-security-policy-generator'
-  gem "jekyll-feed", "~> 0.12"
+  gem "jekyll-feed", "~> 0.18"
   gem "jekyll-drawio"
   gem "jekyll-redirect-from"
 end
