@@ -1,6 +1,6 @@
 repos:
   - repo: https://github.com/NHSDigital/nhs-notify-shared-modules
-    rev: 6.0.0
+    rev: 6.2.2
     hooks:
       - id: scan-secrets
         args: [check=staged-changes]
@@ -8,7 +8,10 @@ repos:
         args: [check=staged-changes]
       - id: check-markdown-format
         args: [check=staged-changes]
-      - id: check-english-usage
-        args: [check=staged-changes]
       - id: scan-dependencies # make githooks-dependencies
         stages: [manual]
+  - repo: https://github.com/NHSDigital/nhs-notify-shared-modules
+    rev: 6.0.0
+    hooks:
+      - id: check-english-usage
+        args: [check=staged-changes]

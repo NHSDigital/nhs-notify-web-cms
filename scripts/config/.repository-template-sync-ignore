@@ -1,0 +1,5 @@
+# Repository-specific tool versions and lockfiles
+.tool-versions
+mise.toml
+mise.lock
+**/.mise/locks/

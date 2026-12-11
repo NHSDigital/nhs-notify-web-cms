@@ -46,10 +46,31 @@ updates:
     cooldown:
       default-days: 7
 
-  - package-ecosystem: "npm"
-    # Refers to root directory only as updating pnpm workspaces from inside a workspace subdirectory is not supported
+  - package-ecosystem: "bundler"
     directories:
-      - "/"
+      - "/docs"
+    schedule:
+      interval: "daily"
+    commit-message:
+      prefix: "CCM-9336: "
+    cooldown:
+      default-days: 7
+    groups:
+      patch-and-minor:
+        patterns:
+          - "*"
+        update-types:
+          - "minor"
+          - "patch"
+      major:
+        patterns:
+          - "*"
+        update-types:
+          - "major"
+
+  - package-ecosystem: "npm"
+    directories:
+      - "/docs"
     schedule:
       interval: "daily"
     commit-message:
@@ -148,28 +169,6 @@ updates:
           - "version-update:semver-major"
 
   - package-ecosystem: "pip"
-    directories:
-      - "/*"
-    schedule:
-      interval: "daily"
-    commit-message:
-      prefix: "CCM-9336: "
-    cooldown:
-      default-days: 7
-    groups:
-      patch-and-minor:
-        patterns:
-          - "*"
-        update-types:
-          - "minor"
-          - "patch"
-      major:
-        patterns:
-          - "*"
-        update-types:
-          - "major"
-
-  - package-ecosystem: "terraform"
     directories:
       - "/*"
     schedule:

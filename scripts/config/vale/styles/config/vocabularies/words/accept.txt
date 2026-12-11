@@ -38,6 +38,7 @@ pending_virus_check
 permanent_failure
 phoneNumber
 Podman
+[Pp]rek
 precompiled
 Python
 realtime

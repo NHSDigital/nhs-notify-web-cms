@@ -1,0 +1,3 @@
+# Repository-specific image pins and Node setup
+.docker-versions
+.github/actions/node-install/action.yaml

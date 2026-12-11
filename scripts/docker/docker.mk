@@ -7,8 +7,7 @@
 docker-build: # Build Docker image - optional: docker_dir|dir=[path to the Dockerfile to use, default is '.'] @Development
 	make _docker cmd="build" \
 		dir=$(or ${docker_dir}, ${dir})
-	file=$(or ${docker_dir}, ${dir})/Dockerfile.effective
-	scripts/docker/dockerfile-linter.sh
+	file=$(or ${docker_dir}, ${dir}, .)/Dockerfile.effective scripts/docker/dockerfile-linter.sh
 
 docker-push: # Push Docker image - optional: docker_dir|dir=[path to the image directory where the Dockerfile is located, default is '.'] @Development
 	make _docker cmd="push" \

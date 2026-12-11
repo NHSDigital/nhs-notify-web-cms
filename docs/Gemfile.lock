@@ -115,6 +115,7 @@ GEM
     webrick (1.8.2)
 
 PLATFORMS
+  arm64-darwin
   arm64-darwin-23
   x86_64-linux
 

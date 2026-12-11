@@ -33,6 +33,17 @@ This will setup a development environment for you to edit the web site in. The f
 - A GitHub account
 - For submitting changes; [**code must be signed** with a GPG key](setup/gpg.md) linked to your GitHub account.
 
+### Local development setup
+
+For mise and prek installation, see [PLAT-KOP-027 - Local Setup for Mise Prek](https://nhsd-confluence.digital.nhs.uk/spaces/RIS/pages/1559872281/PLAT-KOP-027+-+Local+Setup+for+Mise+Prek). From the repository root, with mise active:
+
+```sh
+make config
+prek run --config scripts/config/pre-commit.yaml --all-files
+```
+
+See [developer setup](docs/README.md) for Jekyll and site-specific instructions.
+
 #### Setup guides
 
 - [GPG setup for Codespaces](setup/gpg.md)
