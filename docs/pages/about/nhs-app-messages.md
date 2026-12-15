@@ -70,3 +70,15 @@ This feature is currently available to national programmes where:
 - the message is not in an additional language or accessible format, such as braille or large print
 
 This feature will be available to more organisations later in 2026.
+
+## Reply options
+
+Reply options let recipients respond to NHS app messages. For example, to confirm if they can attend an appointment.
+
+You can add up to 6 reply options that recipients can choose from. The reply options will appear below your main message in the NHS app.
+
+{% include components/inset-text.html
+  text='Reply options are currently only available to NHS Notify users who use their own software to create messages via NHS Notify API. They will be available to create in the NHS Notify account in 2027.'
+%}
+
+Find out more about reply options.
