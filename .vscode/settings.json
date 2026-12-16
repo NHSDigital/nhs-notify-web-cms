@@ -1,18 +1,12 @@
 {
-  "files.exclude": {
-    "**/.git": true,
-    "**/.svn": true,
-    "**/.hg": true,
-    "**/CVS": true,
+    "files.exclude": {
     "**/.DS_Store": true,
-    "**/Thumbs.db": true,
+    "**/.git": true,
+    "**/.hg": true,
     "**/.ruby-lsp": true,
-    ".devcontainer": true,
-    ".github": true,
-    ".vscode": false,
-    "infrastructure": true,
-    "scripts": true,
-    "terraform": true,
-    "tests": true
+    "**/.svn": true,
+    "**/CVS": true,
+    "**/Thumbs.db": true,
+    "docs": false
   }
 }

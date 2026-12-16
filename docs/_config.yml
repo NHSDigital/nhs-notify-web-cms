@@ -105,5 +105,6 @@ exclude:
   - adr/
   - "*.component.md"
   - Makefile
-  - package-lock.json
+  - pnpm-lock.yaml
+  - pnpm-workspace.yaml
   - package.json

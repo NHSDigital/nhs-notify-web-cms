@@ -9,16 +9,16 @@ cd "$(git rev-parse --show-toplevel)"
 cd docs
 
 # Run Jekyll app in PM2 container
-npm run app:start
+pnpm run app:start
 
 # Wait for web application
 sleep 5
 
 # Run accessibility tests
-npm run test:accessibility
+pnpm run test:accessibility
 
 # Kill PM2 container
-npm run app:stop
+pnpm run app:stop
 
 # Return to original directory
 cd -

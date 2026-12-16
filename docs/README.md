@@ -2,7 +2,7 @@
 
 ## Setup
 
-> For a non-technical approach read the instructions [here](../README.md).
+> For a non-technical approach, read the [website instructions](../README.md).
 
 In the `docs` directory run the following command:
 
@@ -10,7 +10,7 @@ In the `docs` directory run the following command:
 make install
 ```
 
-This will install dependencies required by `Jekyll` and `npm`. On this install step we copy out `nhsuk.min.js` from `node_modules/nhsuk-frontend/dist`.
+This installs dependencies required by `Jekyll` and `pnpm` and copies the NHS frontend JavaScript bundle to `assets/js/nhsuk-frontend.min.js`.
 
 ## Running the application
 
@@ -30,7 +30,7 @@ make s
 
 ## Writing content
 
-This project aims to keep content written in pure markdown with the exception of certain components supplied by the nhsuk design system.
+This project aims to keep content written in pure markdown with the exception of certain components supplied by the NHS design system.
 
 ### Markdown and Jekyll Examples
 
@@ -40,7 +40,7 @@ The `/examples/` page is only available when the application is run in `debug` m
 
 ## Creating Jekyll include components
 
-To write a Jekyll component please follow the guidance in [Jekyll \_includes](https://jekyllrb.com/docs/includes/). We have also adopted a pattern to use [Jekyll liquid filters](https://jekyllrb.com/docs/liquid/filters/) to apply `escaping` and `encoding` to input variables notably;
+To write a Jekyll component please follow the guidance in [Jekyll includes](https://jekyllrb.com/docs/includes/). We have also adopted a pattern to use [Jekyll liquid filters](https://jekyllrb.com/docs/liquid/filters/) to apply `escaping` and `encoding` to input variables notably;
 
 - `uri_escape` to escape any passed in URLS
 - `xml_escape` to encode any special characters being used on HTML attributes
@@ -59,11 +59,11 @@ When writing content you may need to `encode` special characters. What this mean
 | <         | `&lt;`   | Less than sign    |
 | >         | `&gt;`   | Greater than sign |
 
-The above table contains the main characters which could cause issues. A more extensive list can be found [here](https://psdtowp.net/html-codes-special-characters.html).
+The above table contains the main characters which could cause issues. See the [complete list of special characters](https://psdtowp.net/html-codes-special-characters.html).
 
 ## NHS styled Jekyll components
 
-Below is a list of the supported nhsuk [design system components](https://service-manual.nhs.uk/design-system/components) to use in `markdown` and `html` files.
+Below is a list of the supported NHS [design system components](https://service-manual.nhs.uk/design-system/components) to use in `markdown` and `html` files.
 
 - [Image](_includes/components/docs/image.component.md)
 - [Action link](_includes/components/docs/action-link.component.md)
@@ -74,12 +74,12 @@ Below is a list of the supported nhsuk [design system components](https://servic
 
 We have an assets folder which is used to put files such as;
 
-- favicons
+- website icons
 - images
-- Javascript
-- CSS
+- JavaScript
+- css
 
-If you have new images, favicons or other assets place them in the corresponding folder and the asset will be available via `/assets/<assert_type>/<asset_name>` for example `/assets/images/landing-main-image.svg`.
+If you have new images, website icons or other assets place them in the corresponding folder and the asset will be available via `/assets/<assert_type>/<asset_name>` for example `/assets/images/landing-main-image.svg`.
 
 ## Accessibility
 
@@ -90,7 +90,7 @@ To run an accessibility test ensure the web application in running by following 
 Run the following command:
 
 ```bash
-npm run test:accessibility
+pnpm run test:accessibility
 ```
 
 The accessibility results are output in both the terminal and in the following location `.reports/accessibility/index.html`.

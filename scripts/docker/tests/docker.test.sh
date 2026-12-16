@@ -28,6 +28,9 @@ function main() {
   tests=( \
     test-docker-build \
     test-docker-image-from-signature \
+    test-docker-comment-only-versions \
+    test-docker-image-pin-precedence \
+    test-docker-version-precedence \
     test-docker-version-file \
     test-docker-test \
     test-docker-run \
@@ -66,7 +69,7 @@ function test-docker-build() {
   # Arrange
   export BUILD_DATETIME="2023-09-04T15:46:34+0000"
   # Act
-  docker-build > /dev/null 2>&1
+  TOOL_VERSIONS="$(git rev-parse --show-toplevel)/scripts/docker/tests/.tool-versions.test" docker-build
   # Assert
   docker image inspect "${DOCKER_IMAGE}:$(_get-effective-version)" > /dev/null 2>&1 && return 0 || return 1
 }
@@ -74,13 +77,77 @@ function test-docker-build() {
 function test-docker-image-from-signature() {
 
   # Arrange
+  local TOOL_VERSIONS
   TOOL_VERSIONS="$(git rev-parse --show-toplevel)/scripts/docker/tests/.tool-versions.test"
   cp Dockerfile Dockerfile.effective
   # Act
   _replace-image-latest-by-specific-version
   # Assert
-  grep -q "FROM python:.*-alpine.*@sha256:.*" Dockerfile.effective && return 0 || return 1
+  grep -q "FROM python@sha256:.*" Dockerfile.effective && return 0 || return 1
 }
+
+function test-docker-comment-only-versions() {
+  local versions_file
+  versions_file=$(mktemp)
+  printf '# no active image pins\n' > "$versions_file"
+  cp Dockerfile Dockerfile.effective
+  TOOL_VERSIONS="$versions_file" _replace-image-latest-by-specific-version
+  rm -f "$versions_file"
+  grep -q "FROM python:latest" Dockerfile.effective
+}
+
+function test-docker-image-pin-precedence() (
+  local test_dir
+  test_dir=$(mktemp -d)
+  trap 'rm -f "$test_dir/versions" "$test_dir/Dockerfile.effective"; rmdir "$test_dir"' EXIT
+
+  local digest="sha256:0135ae6442d1269379860b361760ad2cf6ab7c403d21935a8015b48d5bf78a86"
+  printf 'python 3.13.2\n# docker/python 3.11.4-alpine@%s\n' "$digest" > "$test_dir/versions"
+  printf 'FROM python:latest\n' > "$test_dir/Dockerfile.effective"
+  TOOL_VERSIONS="$test_dir/versions" dir="$test_dir" _replace-image-latest-by-specific-version
+  grep -Fxq "FROM python@$digest" "$test_dir/Dockerfile.effective" || return 1
+
+  printf '# docker/python 3.11.4-alpine@%s\npython 3.13.2\n' "$digest" > "$test_dir/versions"
+  printf 'FROM python:latest\n' > "$test_dir/Dockerfile.effective"
+  TOOL_VERSIONS="$test_dir/versions" dir="$test_dir" _replace-image-latest-by-specific-version
+  grep -Fxq "FROM python@$digest" "$test_dir/Dockerfile.effective" || return 1
+
+  printf 'python 3.13.2\n' > "$test_dir/versions"
+  printf 'FROM python:latest\n' > "$test_dir/Dockerfile.effective"
+  TOOL_VERSIONS="$test_dir/versions" dir="$test_dir" _replace-image-latest-by-specific-version
+  grep -Fxq 'FROM python:3.13.2' "$test_dir/Dockerfile.effective"
+)
+
+function test-docker-version-precedence() (
+  local test_dir
+  test_dir=$(mktemp -d)
+  trap 'rm -f "$test_dir/.docker-versions" "$test_dir/.tool-versions" "$test_dir/override" "$test_dir/Dockerfile.effective"; rmdir "$test_dir"' EXIT
+
+  function git() {
+    case "$*" in
+      "rev-parse --show-toplevel") printf '%s\n' "$test_dir" ;;
+      "rev-parse --short HEAD") printf '%s\n' testhash ;;
+      *) return 1 ;;
+    esac
+  }
+  function docker() {
+    case "$1" in
+      images) printf 'python 1\npython 2\npython 3\npython latest\n' ;;
+      *) return 1 ;;
+    esac
+  }
+
+  printf '# docker/python 1\n' > "$test_dir/.docker-versions"
+  printf '# docker/python 2\n' > "$test_dir/.tool-versions"
+  printf '# docker/python 3\n' > "$test_dir/override"
+  unset TOOL_VERSIONS
+  [ "$(name=python docker-get-image-version-and-pull)" = "python:1" ] || return 1
+  [ "$(name=python TOOL_VERSIONS="$test_dir/override" docker-get-image-version-and-pull)" = "python:3" ] || return 1
+  rm -f "$test_dir/.docker-versions"
+  [ "$(name=python docker-get-image-version-and-pull)" = "python:2" ] || return 1
+  printf '# no active image pins\n' > "$test_dir/override"
+  [ "$(name=python TOOL_VERSIONS="$test_dir/override" docker-get-image-version-and-pull)" = "python:latest" ] || return 1
+)
 
 function test-docker-version-file() {
 
