@@ -1,29 +1,29 @@
 ---
 layout: mini-hub
-title: Overview
+title: Failure codes and descriptions
 nav_title: Failure codes and descriptions
 nav_order: 9.5
-permalink: /using-nhs-notify/failure-codes
+permalink: /using-nhs-notify/failure-codes-and-descriptions
 section: Sending messages
-mini_hub_topic: Failure codes and descriptions
+mini_hub_topic: Overview
 mini_hub_pages:
-  - title: Overview
-    url: /using-nhs-notify/failure-codes
+  - title: Failure codes and descriptions
+    url: /using-nhs-notify/failure-codes-and-descriptions
     current: true
   - title: Message failure codes and descriptions
-    url: /using-nhs-notify/failure-codes/message
+    url: /using-nhs-notify/failure-codes/message-failure-codes-and-descriptions
   - title: Channel failure codes and descriptions
-    url: /using-nhs-notify/failure-codes/channel
+    url: /using-nhs-notify/failure-codes/channel-failure-codes-and-descriptions
 
 previous_page:
 
 next_page:
   title: Message failure codes and descriptions
-  url: /using-nhs-notify/failure-codes/message
+  url: /using-nhs-notify/failure-codes/message-failure-codes-and-descriptions
 published: true
 ---
 
-Use these pages to get more details about [message failure codes and descriptions](/using-nhs-notify/failure-codes/message) and [channel failure codes and descriptions](/using-nhs-notify/failure-codes/channel).
+Use these pages to get more details about [message failure codes and descriptions](/using-nhs-notify/failure-codes/message-failure-codes-and-descriptions) and [channel failure codes and descriptions](/using-nhs-notify/failure-codes/channel-failure-codes-and-descriptions).
 
 A message can fail to reach the recipient because either:
 

@@ -1,24 +1,24 @@
 ---
 layout: mini-hub
-title: Message failures
+title: Message failure codes and descriptions
 nav_order: 2
-permalink: /using-nhs-notify/failure-codes/message
+permalink: /using-nhs-notify/failure-codes/message-failure-codes-and-descriptions
 mini_hub_topic: Failure codes and descriptions
 mini_hub_pages:
-  - title: Overview
-    url: /using-nhs-notify/failure-codes
+  - title: Failure codes and descriptions
+    url: /using-nhs-notify/failure-codes-and-descriptions
   - title: Message failure codes and descriptions
     url:
     current: true
   - title: Channel failure codes and descriptions
-    url: /using-nhs-notify/failure-codes/channel
+    url: /using-nhs-notify/failure-codes/channel-failure-codes-and-descriptions
 
 previous_page:
-  title: Overview
-  url: /using-nhs-notify/failure-codes
+  title: Failure codes and descriptions
+  url: /using-nhs-notify/failure-codes-and-descriptions
 next_page:
   title: Channel failure codes and descriptions
-  url: /using-nhs-notify/failure-codes/channel
+  url: /using-nhs-notify/failure-codes/channel-failure-codes-and-descriptions
 published: true
 ---
 
