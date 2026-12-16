@@ -42,7 +42,7 @@ You can use the following PDS fields in your message template:
 Make sure your personalisation fields in your template match the PDS personalisation fields. This includes using the correct order of upper and lower case letters. For example:
 
 {% include components/inset-text.html
-  text='`Hello ((fullName)), your NHS Number is ((nhsNumber)). Your appointment is on ((date)).`'
+  text='`Hello ((fullName)), your NHS Number is ((nhsNumber)).`'
 %}
 
 Learn more about the <a href="https://digital.nhs.uk/services/personal-demographics-service" target="_blank">Personal Demographics Service (PDS) (opens in a new tab)</a>.

@@ -21,4 +21,6 @@ paths = [
   '''poetry.lock''',
   '''yarn.lock''',
   '''Gemfile.lock''',
+  '''(^|/)mise\.lock$''',
+  '''(^|/)\.mise/locks/''',
 ]
