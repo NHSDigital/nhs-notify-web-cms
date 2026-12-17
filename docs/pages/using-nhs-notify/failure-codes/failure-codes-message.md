@@ -24,7 +24,7 @@ published: true
 
 Find out more about why a message failed to reach the recipient. Search for more details using the failure code or description.
 
-### Missing or incorrect data from the client (CLIV)
+## Missing or incorrect data from the client (CLIV)
 
 | Failure code  | Failure description                                                               | Detail                                                                                                                             |
 | ------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
@@ -33,7 +33,7 @@ Find out more about why a message failed to reach the recipient. Search for more
 | MFR_CLIV_0005 | Invalid nhsNumber format. Invalid personalisation using restricted default fields | You entered information into a field that does not support customisation, and the recipient's NHS number is in an incorrect format |
 | MFR_CLIV_0008 | Message body must not be empty                                                    | You left the message body empty. You must include a message                                                                        |
 
-### Message failed when data was checked in PDS (PDSV)
+## Message failed when data was checked in PDS (PDSV)
 
 | Failure code          | Failure description                                               | Detail                                                                                                                                                                                                                                                                     |
 | --------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -98,7 +98,7 @@ Find out more about why a message failed to reach the recipient. Search for more
 | MFR_PDSV_0113.UNKNOWN | Patient has exit code UNKNOWN                                     | The recipient has the exit code UNKNOWN on their PDS record, so you cannot contact them. [Find out more about recipients you cannot message](https://notify.nhs.uk/using-nhs-notify/recipients-you-cannot-message#exit-codes)                                              |
 | MFR_PDSV_0213.UNKNOWN | Validation failed on re-enrichment: Patient has exit code UNKNOWN | The recipient has the exit code UNKNOWN on their PDS record, so you cannot contact them. [Find out more about recipients you cannot message](https://notify.nhs.uk/using-nhs-notify/recipients-you-cannot-message#exit-codes)                                              |
 
-### Message failed because of a Notify configuration error, or the routing and patient combination didn't result in a useable communication channel (CFGV)
+## Message failed because of a Notify configuration error, or the routing and patient combination didn't result in a useable communication channel (CFGV)
 
 | Failure code  | Failure description                                | Detail                                                                                                                                                                                       |
 | ------------- | -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -107,7 +107,7 @@ Find out more about why a message failed to reach the recipient. Search for more
 | MFR_CFGV_0006 | No valid primary request item plans were generated | You tried to send 2 or more messages to the recipient at the same time using different channels.<br>Your primary channel could not send the message, so we did not try the secondary channel |
 | MFR_CFGV_0007 | Matched exclusion rule                             | You chose not to send letters to recipients with certain postal addresses.<br>The recipient's address matched one of these conditions, so we did not send the message                        |
 
-### No identifiable category (MISC)
+## No identifiable category (MISC)
 
 | Failure code  | Failure description       | Detail                                                                                                                                                                                                                                                                 |
 | ------------- | ------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -116,7 +116,7 @@ Find out more about why a message failed to reach the recipient. Search for more
 | MFR_MISC_0005 | Unknown failure reason    | We could not send this message. We do not have any more information about the issue                                                                                                                                                                                    |
 | MFR_MISC_0006 | Manual Update             | A member of the NHS Notify support team manually stopped the message.<br>They may have stopped it because of a technical problem or because your organisation asked them to                                                                                            |
 
-### Supplier error (SUPE)
+## Supplier error (SUPE)
 
 | Failure code  | Failure description                | Detail                                                                                                                                                                |
 | ------------- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

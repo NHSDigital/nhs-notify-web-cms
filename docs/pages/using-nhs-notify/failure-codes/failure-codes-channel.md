@@ -22,14 +22,14 @@ published: true
 
 Find out more about why a channel in your routing plan failed to send a message. Search for more details using the failure code or description.
 
-### Missing or incorrect data from the client (CLIV)
+## Missing or incorrect data from the client (CLIV)
 
 | Failure code  | Failure description                     | Detail                                                                                                                                            |
 | ------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | CFR_CLIV_0001 | Alternative contact detail is malformed | The recipient's alternative contact details are in an incorrect format.<br>This could include their phone number, email address or postal address |
 | CFR_CLIV_0002 | Invalid postcode                        | The recipient's postcode is in an incorrect format or does not exist                                                                              |
 
-### Channel failed to send message when data was checked in PDS (PDSV)
+## Channel failed to send message when data was checked in PDS (PDSV)
 
 | Failure code          | Failure description                                                | Detail                                                                                                                                                                                                                                                                     |
 | --------------------- | ------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -64,7 +64,7 @@ Find out more about why a channel in your routing plan failed to send a message.
 | CFR_PDSV_0213.SDL     | Validation failed on re-enrichment: Patient has exit code SDL      | The recipient has the exit code SDL (Services dependant notified locally) on their PDS record, so you cannot contact them. [Find out more about recipients you cannot message](https://notify.nhs.uk/using-nhs-notify/recipients-you-cannot-message#exit-codes)            |
 | CFR_PDSV_0213.SDN     | Validation failed on re-enrichment: Patient has exit code SDN      | The recipient has the exit code SDN (Services dependant notified nationally) on their PDS record, so you cannot contact them. [Find out more about recipients you cannot message](https://notify.nhs.uk/using-nhs-notify/recipients-you-cannot-message#exit-codes)         |
 
-### Channel failed to send message because of a Notify configuration error, or the routing and patient combination didn't result in a useable communication channel (CFGV)
+## Channel failed to send message because of a Notify configuration error, or the routing and patient combination didn't result in a useable communication channel (CFGV)
 
 | Failure code  | Failure description                 | Detail                                                                                                 |
 | ------------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------ |
@@ -72,7 +72,7 @@ Find out more about why a channel in your routing plan failed to send a message.
 | CFR_CFGV_0002 | No reachable communication channels | None of the available channels could send the message                                                  |
 | CFR_CFGV_0007 | Matched exclusion rule              | The recipient's address appears on an exclusion list, so we cannot deliver the message to this address |
 
-### No identifiable category (MISC)
+## No identifiable category (MISC)
 
 | Failure code  | Failure description                                                   | Detail                                                                                                                   |
 | ------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ |
@@ -82,7 +82,7 @@ Find out more about why a channel in your routing plan failed to send a message.
 | CFR_MISC_0006 | Phone number is not valid – double check the phone number you entered | The phone number is in the correct format, but the number does not exist                                                 |
 | CFR_MISC_0007 | Message not delivered in specified time frame                         | We did not deliver the text message or email within the specified time frame.<br>This does not apply to NHS App messages |
 
-### Supplier error (SUPE)
+## Supplier error (SUPE)
 
 | Failure code  | Failure description                                                                                             | Detail                                                                                                                                      |
 | ------------- | --------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
