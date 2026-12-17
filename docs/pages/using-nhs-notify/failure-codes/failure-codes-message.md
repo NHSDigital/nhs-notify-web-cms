@@ -24,7 +24,7 @@ published: true
 
 Find out more about why a message failed to reach the recipient. Search for more details using the failure code or description.
 
-## Missing or incorrect data from the client (CLIV)
+### Missing or incorrect data from the client (CLIV)
 
 | Failure code  | Failure description                                                               | Detail                                                                                                                             |
 | ------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
