@@ -1,11 +1,20 @@
 # NHS Notify Code Owners
+# Review-by: 2030-01-01
 
-*                         @NHSDigital/nhs-notify-amet
-/.github/                 @NHSDigital/nhs-notify-amet
-*.code-workspace          @NHSDigital/nhs-notify-amet
-/docs/                    @NHSDigital/nhs-notify-web-cms
-/scripts/config/vale/vale.ini  @NHSDigital/nhs-notify-web-cms
-/scripts/config/vale/styles/Vocab/words/accept.txt @NHSDigital/nhs-notify-web-cms
-# Default protection for codeowners, must be last in file.
-/.github/CODEOWNERS       @NHSDigital/nhs-notify-code-owners
-/CODEOWNERS               @NHSDigital/nhs-notify-code-owners
+# Notify default owners
+*                             @NHSDigital/nhs-notify
+
+/.github/                     @NHSDigital/nhs-notify-admins
+*.code-workspace              @NHSDigital/nhs-notify-admins
+/infrastructure/terraform/    @NHSDigital/nhs-notify-platform
+
+/docs/                                               @NHSDigital/nhs-notify
+/scripts/config/vale/styles/vocabularies/words/      @NHSDigital/nhs-notify
+
+# Gitleaks files owned by platform
+.gitleaksignore                @NHSDigital/nhs-notify-platform
+/scripts/config/gitleaks.toml  @NHSDigital/nhs-notify-platform
+
+# Codeowners must be final check
+/.github/CODEOWNERS           @NHSDigital/nhs-notify-code-owners
+/CODEOWNERS                   @NHSDigital/nhs-notify-code-owners
