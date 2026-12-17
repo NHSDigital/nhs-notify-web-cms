@@ -22,7 +22,7 @@ published: true
 
 Find out more about why a channel in your routing plan failed to send a message. Search for more details using the failure code or description.
 
-### Missing or incorrect data from the client (CLIV)
+## Missing or incorrect data from the client (CLIV)
 
 | Failure code  | Failure description                     | Detail                                                                                                                                            |
 | ------------- | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
