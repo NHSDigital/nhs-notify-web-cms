@@ -5,7 +5,7 @@ nav_order: 2
 permalink: /using-nhs-notify/failure-codes/message-failure-codes-and-descriptions
 mini_hub_topic: Failure codes and descriptions
 mini_hub_pages:
-  - title: Failure codes and descriptions
+  - title: Overview
     url: /using-nhs-notify/failure-codes-and-descriptions
   - title: Message failure codes and descriptions
     url:
@@ -14,7 +14,7 @@ mini_hub_pages:
     url: /using-nhs-notify/failure-codes/channel-failure-codes-and-descriptions
 
 previous_page:
-  title: Failure codes and descriptions
+  title: Overview
   url: /using-nhs-notify/failure-codes-and-descriptions
 next_page:
   title: Channel failure codes and descriptions
@@ -24,7 +24,7 @@ published: true
 
 Find out more about why a message failed to reach the recipient. Search for more details using the failure code or description.
 
-### Missing or incorrect data from the client (CLIV)
+## Missing or incorrect data from the client (CLIV)
 
 | Failure code  | Failure description                                                               | Detail                                                                                                                             |
 | ------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |

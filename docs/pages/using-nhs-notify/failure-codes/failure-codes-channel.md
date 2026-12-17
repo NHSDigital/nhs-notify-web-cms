@@ -5,7 +5,7 @@ nav_order: 3
 permalink: /using-nhs-notify/failure-codes/channel-failure-codes-and-descriptions
 mini_hub_topic: Failure codes and descriptions
 mini_hub_pages:
-  - title: Failure codes and descriptions
+  - title: Overview
     url: /using-nhs-notify/failure-codes-and-descriptions
   - title: Message failure codes and descriptions
     url: /using-nhs-notify/failure-codes/message-failure-codes-and-descriptions

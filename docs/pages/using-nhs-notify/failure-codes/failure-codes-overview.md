@@ -1,13 +1,13 @@
 ---
 layout: mini-hub
-title: Failure codes and descriptions
+title: Overview
 nav_title: Failure codes and descriptions
 nav_order: 9.5
 permalink: /using-nhs-notify/failure-codes-and-descriptions
 section: Sending messages
-mini_hub_topic: Overview
+mini_hub_topic: Failure codes and descriptions
 mini_hub_pages:
-  - title: Failure codes and descriptions
+  - title: Overview
     url: /using-nhs-notify/failure-codes-and-descriptions
     current: true
   - title: Message failure codes and descriptions
