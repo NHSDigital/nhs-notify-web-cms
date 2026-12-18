@@ -15,8 +15,10 @@ redirect_from: /about/roadmap
 This page shows the latest updates to NHS Notify and what we plan to work on next.
 
 This information is a guide. It does not cover everything we do and some things may change.
+
 ## Latest features and updates
 
+- Enabled reply options, so recipients can send set replies to NHS app messages if you use your own software to create message templates via NHS Notify API
 - Eligible national programmes can send text message notifications to prompt recipients to read their messages in the NHS App
 - Users can create and manage their own message templates
 - Multiple users can access the same service account so teams can manage work at the same time
@@ -25,6 +27,7 @@ This information is a guide. It does not cover everything we do and some things 
 
 ## What we're working on now
 
+- Introducing reply options for NHS Notify account users, so they can create and send NHS app messages that recipients can reply to
 - Improving the speed of onboarding new users and providing clearer updates
 - Increasing capacity and reliability of letter printing by adding new print suppliers
 - Allowing users to manage their own message plans from a list of standard options
@@ -33,7 +36,6 @@ This information is a guide. It does not cover everything we do and some things 
 
 ## What we'll do later
 
-- Introduce 2-way messaging between patients and clinicians through the NHS App
 - Categorise messages by type to help identify types of messages sent and to report outcomes of different types of messages
 - Enable users to send email notifications for recipients who have not read their messages in the NHS App
 - Develop a more effective approach to reasonable and written language adjustments by using NHS patient flags and data from Patient Data Manager
