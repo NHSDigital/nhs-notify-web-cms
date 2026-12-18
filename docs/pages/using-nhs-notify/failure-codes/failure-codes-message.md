@@ -26,12 +26,24 @@ Find out more about why a message failed to reach the recipient. Search for more
 
 ## Missing or incorrect data from the client (CLIV)
 
-| Failure code  | Failure description                                                               | Detail                                                                                                                             |
-| ------------- | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| MFR_CLIV_0003 | Invalid nhsNumber format                                                          | The recipient's NHS number is in an incorrect format                                                                               |
-| MFR_CLIV_0004 | Invalid personalisation using restricted default fields                           | You entered information into a field that does not support customisation                                                           |
+| Failure code | Failure description | Detail |
+| ------------ | ------------------- | ------ |
+
+<!-- vale off -->
+
+| MFR_CLIV_0003 | Invalid nhsNumber format | The recipient's NHS number is in an incorrect format |
+
+<!-- vale on -->
+
+| MFR_CLIV_0004 | Invalid personalisation using restricted default fields | You entered information into a field that does not support customisation |
+
+<!-- vale off -->
+
 | MFR_CLIV_0005 | Invalid nhsNumber format. Invalid personalisation using restricted default fields | You entered information into a field that does not support customisation, and the recipient's NHS number is in an incorrect format |
-| MFR_CLIV_0008 | Message body must not be empty                                                    | You left the message body empty. You must include a message                                                                        |
+
+<!-- vale on -->
+
+| MFR_CLIV_0008 | Message body must not be empty | You left the message body empty. You must include a message |
 
 ## Message failed when data was checked in PDS (PDSV)
 
