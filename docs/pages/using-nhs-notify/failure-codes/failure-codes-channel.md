@@ -91,8 +91,6 @@ Find out more about why a channel in your routing plan failed to send a message.
 | CFR_SUPE_0003 | Reached maximum retries with failure reason: TEMPORARY-FAILURE                                                  | We reached the maximum number of attempts to send the message because of a temporary failure                                                |
 | CFR_SUPE_0004 | Request has been stopped.                                                                                       | Someone manually stopped the request to send the message                                                                                    |
 | CFR_SUPE_0005 | TEMPORARY-FAILURE                                                                                               | We could not deliver the message. The recipient's full inbox or anti-spam filter may have prevented us from delivering the email            |
-<!-- vale off -->
 | CFR_SUPE_0006 | Unnotified                                                                                                      | The recipient did not read the message within the specified time frame                                                                      |
-<!-- vale on -->
 | CFR_SUPE_0007 | ValidationError: Address lines must not start with any of the following characters: @ ( ) = [ ] ” / , &lt; &gt; | Do not start an address line with any of these characters: @ ( ) = [ ] ” / , &lt; &gt;.<br>Remove the character and enter the address again |
 | CFR_SUPE_0009 | TECHNICAL-FAILURE                                                                                               | A problem between the message sender and message provider prevented us from sending the message                                             |
