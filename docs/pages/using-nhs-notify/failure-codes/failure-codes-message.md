@@ -28,17 +28,8 @@ Find out more about why a message failed to reach the recipient. Search for more
 
 | Failure code | Failure description | Detail |
 | ------------ | ------------------- | ------ |
-
-<!-- vale off -->
-
 | MFR_CLIV_0003 | Invalid nhsNumber format | The recipient's NHS number is in an incorrect format |
-
-<!-- vale on -->
-
 | MFR_CLIV_0004 | Invalid personalisation using restricted default fields | You entered information into a field that does not support customisation |
-
-<!-- vale off -->
-
 | MFR_CLIV_0005 | Invalid nhsNumber format. Invalid personalisation using restricted default fields | You entered information into a field that does not support customisation, and the recipient's NHS number is in an incorrect format |
 
 <!-- vale on -->
