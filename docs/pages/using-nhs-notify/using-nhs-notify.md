@@ -30,6 +30,7 @@ This guidance is to help teams understand how to use NHS Notify.
 - [Tell us who you want to message]({% link pages/using-nhs-notify/tell-us-who-you-want-to-message.md %})
 - [Recipients you cannot message]({% link pages/using-nhs-notify/recipients-you-cannot-message.md %})
 - [Message, channel and supplier status]({% link pages/using-nhs-notify/message-status.md %})
+- [Failure codes]({% link pages/using-nhs-notify/failure-codes/failure-codes-overview.md %})
 - [NHS App for messages: new NHS digital-first strategy]({% link pages/using-nhs-notify/nhs-digital-first-strategy.md %})
 
 ## Going live
