@@ -9,7 +9,7 @@ has_children: true
 permalink: /pricing-and-commercial/
 redirect_from: /pricing/
 ---
-Last updated: 7 December 2026
+Last updated: 9 December 2026
 
 It’s free to send NHS App messages and emails through NHS Notify.
 
@@ -22,6 +22,13 @@ There’s also:
 Find out about [charges and how to pay]({% link pages/pricing-and-commercial/charges-and-how-to-pay.md %}).
 
 If your organisation is part of NHS England, you must agree to our [memorandum of understanding and payment terms]({% link pages/pricing-and-commercial/memorandum-of-understanding-and-payment-terms.md %}).
+
+{% include components/inset-text.html
+text='Eligible secondary care trusts can get up to £50,000 of free text messages and letters if they onboard to NHS Notify before August 2027.
+
+Find out if you are eligible to get [support for moving to NHS Notify](/pricing-and-commercial/support-for-moving-to-nhs-notify).'
+classes='nhsuk-u-margin-top-2'
+%}
 
 ## Text messages (SMS)
 
@@ -40,3 +47,11 @@ It costs 75 pence to send a letter with one double-sided sheet of paper using NH
     url='/pricing-and-commercial/letters'
     text='Learn more about letter pricing'
 %}
+
+## Free messaging for secondary care trusts
+
+Eligible secondary care trusts can get up to £50,000 of free messaging if they onboard to NHS Notify before August 2027.
+
+Find out if you are eligible to get support for moving to NHS Notify.
+
+
